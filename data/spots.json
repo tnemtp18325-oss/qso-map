@@ -1859,6 +1859,17 @@
 "src": "psk",
 "t": 1794840792
 },
+"psk|IK4VET/4|15m|CW": {
+"band": "15m",
+"freq": 21.0649,
+"lat": 44.770833333333336,
+"lon": 10.875,
+"mode": "CW",
+"snr": "7",
+"spotter": "IK4VET/4",
+"src": "psk",
+"t": 1796051651
+},
 "psk|IK4VET|20m|CW": {
 "band": "20m",
 "freq": 14.01,
@@ -8538,14 +8549,14 @@
 },
 "psk|NG7M|15m|CW": {
 "band": "15m",
-"freq": 21.04,
+"freq": 21.0649,
 "lat": 41.0625,
 "lon": -112.04166666666666,
 "mode": "CW",
-"snr": "4",
+"snr": "2",
 "spotter": "NG7M",
 "src": "psk",
-"t": 1794080884
+"t": 1796051602
 },
 "psk|NG7M|17m|CW": {
 "band": "17m",
@@ -12846,7 +12857,7 @@
 "snr": 32,
 "spotter": "AC0C",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|AC0C|40m|CW": {
 "band": "40m",
@@ -12890,7 +12901,7 @@
 "snr": 22,
 "spotter": "AC0VW",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|AC0VW|40m|CW": {
 "band": "40m",
@@ -12923,18 +12934,18 @@
 "snr": 3,
 "spotter": "DF4UE",
 "src": "rbn",
-"t": 1796051481
+"t": 1796051482
 },
 "rbn|DF4UE|15m|CW": {
 "band": "15m",
-"freq": 21.0649,
+"freq": 21.0196,
 "lat": 28.5,
 "lon": -13.0,
 "mode": "CW",
-"snr": 5,
+"snr": 4,
 "spotter": "DF4UE",
 "src": "rbn",
-"t": 1796051660
+"t": 1796051943
 },
 "rbn|DF4UE|17m|CW": {
 "band": "17m",
@@ -13001,6 +13012,17 @@
 "spotter": "DK3WW",
 "src": "rbn",
 "t": 1794153943
+},
+"rbn|DR4W|15m|CW": {
+"band": "15m",
+"freq": 21.0648,
+"lat": 49.5,
+"lon": 11.0,
+"mode": "CW",
+"snr": 8,
+"spotter": "DR4W",
+"src": "rbn",
+"t": 1796051812
 },
 "rbn|DR4W|17m|CW": {
 "band": "17m",
@@ -13114,14 +13136,14 @@
 },
 "rbn|GM0UDL|15m|CW": {
 "band": "15m",
-"freq": 21.0649,
+"freq": 21.0196,
 "lat": 57.5,
 "lon": -5.0,
 "mode": "CW",
-"snr": 3,
+"snr": 5,
 "spotter": "GM0UDL",
 "src": "rbn",
-"t": 1796051660
+"t": 1796051943
 },
 "rbn|GM0UDL|17m|CW": {
 "band": "17m",
@@ -13136,14 +13158,14 @@
 },
 "rbn|IK4VET|15m|CW": {
 "band": "15m",
-"freq": 21.0649,
+"freq": 21.0648,
 "lat": 44.5,
 "lon": 11.0,
 "mode": "CW",
 "snr": 7,
 "spotter": "IK4VET",
 "src": "rbn",
-"t": 1796051660
+"t": 1796051812
 },
 "rbn|IK7YTT|10m|CW": {
 "band": "10m",
@@ -13220,7 +13242,7 @@
 "snr": 22,
 "spotter": "K1HTV",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|K1HTV|40m|CW": {
 "band": "40m",
@@ -13253,7 +13275,7 @@
 "snr": 21,
 "spotter": "K1RA",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|K1RA|40m|CW": {
 "band": "40m",
@@ -13286,7 +13308,7 @@
 "snr": 14,
 "spotter": "K2PO",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|K3FEF|17m|CW": {
 "band": "17m",
@@ -13319,7 +13341,7 @@
 "snr": 17,
 "spotter": "K3FEF",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|K3FEF|40m|CW": {
 "band": "40m",
@@ -13363,7 +13385,7 @@
 "snr": 24,
 "spotter": "K3GMQ",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|K3GMQ|40m|CW": {
 "band": "40m",
@@ -13429,7 +13451,7 @@
 "snr": 24,
 "spotter": "K3PA",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|K3PA|40m|CW": {
 "band": "40m",
@@ -13484,7 +13506,7 @@
 "snr": 4,
 "spotter": "K5EM",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|K5EM|40m|CW": {
 "band": "40m",
@@ -13539,7 +13561,7 @@
 "snr": 15,
 "spotter": "K5TR",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|K5TR|40m|CW": {
 "band": "40m",
@@ -13649,7 +13671,7 @@
 "snr": 16,
 "spotter": "K9IMM",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|K9IMM|40m|CW": {
 "band": "40m",
@@ -13682,7 +13704,7 @@
 "snr": 18,
 "spotter": "K9LC",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|K9LC|40m|CW": {
 "band": "40m",
@@ -13825,7 +13847,7 @@
 "snr": 18,
 "spotter": "KD2M",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|KD2M|40m|CW": {
 "band": "40m",
@@ -13913,7 +13935,7 @@
 "snr": 21,
 "spotter": "KD7EFG",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|KD7EFG|40m|CW": {
 "band": "40m",
@@ -14012,7 +14034,7 @@
 "snr": 8,
 "spotter": "KM3T",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|KM3T|40m|CW": {
 "band": "40m",
@@ -14038,14 +14060,14 @@
 },
 "rbn|KM7W|15m|CW": {
 "band": "15m",
-"freq": 21.0649,
+"freq": 21.0196,
 "lat": 46.5,
 "lon": -109.0,
 "mode": "CW",
-"snr": 13,
+"snr": 6,
 "spotter": "KM7W",
 "src": "rbn",
-"t": 1796051660
+"t": 1796051943
 },
 "rbn|KM7W|17m|CW": {
 "band": "17m",
@@ -14122,7 +14144,7 @@
 "snr": 32,
 "spotter": "KO4BHX",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|KO4BHX|40m|CW": {
 "band": "40m",
@@ -14148,14 +14170,14 @@
 },
 "rbn|KW7MM|15m|CW": {
 "band": "15m",
-"freq": 21.0649,
+"freq": 21.0196,
 "lat": 32.5,
 "lon": -111.0,
 "mode": "CW",
-"snr": 19,
+"snr": 24,
 "spotter": "KW7MM",
 "src": "rbn",
-"t": 1796051660
+"t": 1796051943
 },
 "rbn|KW7MM|17m|CW": {
 "band": "17m",
@@ -14276,7 +14298,7 @@
 "snr": 17,
 "spotter": "N2EPE",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|N2YCH|17m|CW": {
 "band": "17m",
@@ -14309,7 +14331,7 @@
 "snr": 13,
 "spotter": "N2YCH",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|N2YCH|40m|CW": {
 "band": "40m",
@@ -14364,7 +14386,7 @@
 "snr": 18,
 "spotter": "N4HAC",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|N5RZ|17m|CW": {
 "band": "17m",
@@ -14386,7 +14408,7 @@
 "snr": 7,
 "spotter": "N5RZ",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|N6TR|30m|CW": {
 "band": "30m",
@@ -14507,7 +14529,7 @@
 "snr": 10,
 "spotter": "N9CO",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|N9CO|40m|CW": {
 "band": "40m",
@@ -14566,14 +14588,14 @@
 },
 "rbn|ND7K|15m|CW": {
 "band": "15m",
-"freq": 21.0649,
+"freq": 21.0196,
 "lat": 34.5,
 "lon": -113.0,
 "mode": "CW",
-"snr": 4,
+"snr": 5,
 "spotter": "ND7K",
 "src": "rbn",
-"t": 1796051660
+"t": 1796051943
 },
 "rbn|ND7K|17m|CW": {
 "band": "17m",
@@ -14606,7 +14628,7 @@
 "snr": 15,
 "spotter": "ND7K",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|ND7K|40m|CW": {
 "band": "40m",
@@ -14683,7 +14705,7 @@
 "snr": 9,
 "spotter": "NG7M",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|NN3RP|20m|CW": {
 "band": "20m",
@@ -14784,16 +14806,27 @@
 "src": "rbn",
 "t": 1795702932
 },
+"rbn|OK2PMU|15m|CW": {
+"band": "15m",
+"freq": 21.0196,
+"lat": 49.5,
+"lon": 19.0,
+"mode": "CW",
+"snr": 1,
+"spotter": "OK2PMU",
+"src": "rbn",
+"t": 1796051943
+},
 "rbn|PJ4WW|15m|CW": {
 "band": "15m",
-"freq": 21.0649,
+"freq": 21.0196,
 "lat": 12.5,
 "lon": -69.0,
 "mode": "CW",
-"snr": 6,
+"snr": 4,
 "spotter": "PJ4WW",
 "src": "rbn",
-"t": 1796051660
+"t": 1796051943
 },
 "rbn|S53A|10m|CW": {
 "band": "10m",
@@ -14848,18 +14881,18 @@
 "snr": 17,
 "spotter": "TI7W",
 "src": "rbn",
-"t": 1796051481
+"t": 1796051482
 },
 "rbn|TI7W|15m|CW": {
 "band": "15m",
-"freq": 21.0649,
+"freq": 21.0196,
 "lat": 10.5,
 "lon": -85.0,
 "mode": "CW",
-"snr": 5,
+"snr": 8,
 "spotter": "TI7W",
 "src": "rbn",
-"t": 1796051660
+"t": 1796051943
 },
 "rbn|TI7W|17m|CW": {
 "band": "17m",
@@ -15024,7 +15057,7 @@
 "snr": 21,
 "spotter": "VE6WZ",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|VE6WZ|40m|CW": {
 "band": "40m",
@@ -15039,14 +15072,14 @@
 },
 "rbn|W0QL|15m|CW": {
 "band": "15m",
-"freq": 21.0649,
+"freq": 21.0196,
 "lat": 39.5,
 "lon": -105.0,
 "mode": "CW",
-"snr": 6,
+"snr": 20,
 "spotter": "W0QL",
 "src": "rbn",
-"t": 1796051660
+"t": 1796051943
 },
 "rbn|W0QL|30m|CW": {
 "band": "30m",
@@ -15057,7 +15090,7 @@
 "snr": 14,
 "spotter": "W0QL",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|W1NT|15m|CW": {
 "band": "15m",
@@ -15101,7 +15134,7 @@
 "snr": 11,
 "spotter": "W1NT",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|W1NT|40m|CW": {
 "band": "40m",
@@ -15156,7 +15189,7 @@
 "snr": 11,
 "spotter": "W2NNN",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|W2NNN|40m|CW": {
 "band": "40m",
@@ -15244,7 +15277,7 @@
 "snr": 10,
 "spotter": "W6YX",
 "src": "rbn",
-"t": 1796051481
+"t": 1796051482
 },
 "rbn|W6YX|15m|CW": {
 "band": "15m",
@@ -15398,7 +15431,7 @@
 "snr": 13,
 "spotter": "WA7LNW",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|WA7LNW|40m|CW": {
 "band": "40m",
@@ -15431,7 +15464,7 @@
 "snr": 27,
 "spotter": "WB6BEE",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|WB6BEE|40m|CW": {
 "band": "40m",
@@ -15475,7 +15508,7 @@
 "snr": 12,
 "spotter": "WC2L",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|WC2L|40m|CW": {
 "band": "40m",
@@ -15508,7 +15541,7 @@
 "snr": 29,
 "spotter": "WE9V",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|WE9V|40m|CW": {
 "band": "40m",
@@ -15585,7 +15618,7 @@
 "snr": 24,
 "spotter": "WS2C",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|WS2C|40m|CW": {
 "band": "40m",
@@ -15651,7 +15684,7 @@
 "snr": 16,
 "spotter": "WT9U",
 "src": "rbn",
-"t": 1796051261
+"t": 1796051262
 },
 "rbn|WT9U|40m|CW": {
 "band": "40m",
