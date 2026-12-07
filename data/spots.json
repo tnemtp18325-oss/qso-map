@@ -10582,17 +10582,6 @@
 "src": "rbn",
 "t": 1796051262
 },
-"rbn|KD7EFG|40m|CW": {
-"band": "40m",
-"freq": 7.022,
-"lat": 41.5,
-"lon": -113.0,
-"mode": "CW",
-"snr": 33,
-"spotter": "KD7EFG",
-"src": "rbn",
-"t": 1794058873
-},
 "rbn|KG6NFJ|40m|CW": {
 "band": "40m",
 "freq": 7.056,
