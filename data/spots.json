@@ -4477,6 +4477,17 @@
 "src": "psk",
 "t": 1796423609
 },
+"psk|KPH|10m|FT8": {
+"band": "10m",
+"freq": 28.0755,
+"lat": 37.10416666666667,
+"lon": -122.95833333333333,
+"mode": "FT8",
+"snr": "9",
+"spotter": "KPH",
+"src": "psk",
+"t": 1796832855
+},
 "psk|KQ4WFN|10m|FT8": {
 "band": "10m",
 "freq": 28.0762,
@@ -7424,6 +7435,17 @@
 "spotter": "VE7OG",
 "src": "psk",
 "t": 1794840763
+},
+"psk|VE7PPE|10m|FT8": {
+"band": "10m",
+"freq": 28.0755,
+"lat": 50.4375,
+"lon": -119.04166666666666,
+"mode": "FT8",
+"snr": "-16",
+"spotter": "VE7PPE",
+"src": "psk",
+"t": 1796833020
 },
 "psk|VE7QQ|17m|FT8": {
 "band": "17m",
