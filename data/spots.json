@@ -12232,17 +12232,6 @@
 "src": "rbn",
 "t": 1796511853
 },
-"rbn|WT8P|20m|CW": {
-"band": "20m",
-"freq": 14.043,
-"lat": 47.5,
-"lon": -123.0,
-"mode": "CW",
-"snr": 10,
-"spotter": "WT8P",
-"src": "rbn",
-"t": 1794185264
-},
 "rbn|WT9U|20m|CW": {
 "band": "20m",
 "freq": 14.0497,
