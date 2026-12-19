@@ -4598,17 +4598,6 @@
 "src": "rbn",
 "t": 1796482909
 },
-"rbn|VA3VF|20m|CW": {
-"band": "20m",
-"freq": 14.043,
-"lat": 45.5,
-"lon": -75.0,
-"mode": "CW",
-"snr": 9,
-"spotter": "VA3VF",
-"src": "rbn",
-"t": 1795121414
-},
 "rbn|VE4EV|17m|CW": {
 "band": "17m",
 "freq": 18.09,
