@@ -3861,17 +3861,6 @@
 "src": "rbn",
 "t": 1795359081
 },
-"rbn|K9TM|40m|CW": {
-"band": "40m",
-"freq": 7.0597,
-"lat": 26.5,
-"lon": -83.0,
-"mode": "CW",
-"snr": 25,
-"spotter": "K9TM",
-"src": "rbn",
-"t": 1795047155
-},
 "rbn|KC0VKN|20m|CW": {
 "band": "20m",
 "freq": 14.015,
