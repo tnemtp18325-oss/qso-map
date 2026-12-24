@@ -352,17 +352,6 @@
 "src": "psk",
 "t": 1797900360
 },
-"psk|EA8/DF4UE|40m|CW": {
-"band": "40m",
-"freq": 7.007,
-"lat": 28.645833333333332,
-"lon": -13.875,
-"mode": "CW",
-"snr": "7",
-"spotter": "EA8/DF4UE",
-"src": "psk",
-"t": 1795481509
-},
 "psk|EA8/LA3JJ|10m|FT8": {
 "band": "10m",
 "freq": 28.0755,
@@ -417,17 +406,6 @@
 "spotter": "EA8BFK",
 "src": "psk",
 "t": 1796510932
-},
-"psk|EA8BFK|40m|CW": {
-"band": "40m",
-"freq": 7.007,
-"lat": 28.604166666666664,
-"lon": -13.875,
-"mode": "CW",
-"snr": "13",
-"spotter": "EA8BFK",
-"src": "psk",
-"t": 1795481585
 },
 "psk|EA8BYO|20m|FT8": {
 "band": "20m",
@@ -3905,17 +3883,6 @@
 "src": "psk",
 "t": 1796051066
 },
-"psk|WC2L|40m|CW": {
-"band": "40m",
-"freq": 7.0416,
-"lat": 42.770833333333336,
-"lon": -73.875,
-"mode": "CW",
-"snr": "9",
-"spotter": "WC2L",
-"src": "psk",
-"t": 1795481945
-},
 "psk|WD4FJF|20m|FT8": {
 "band": "20m",
 "freq": 14.0769,
@@ -4300,17 +4267,6 @@
 "spotter": "DF4UE",
 "src": "rbn",
 "t": 1796510983
-},
-"rbn|DF4UE|40m|CW": {
-"band": "40m",
-"freq": 7.013,
-"lat": 28.5,
-"lon": -13.0,
-"mode": "CW",
-"snr": 3,
-"spotter": "DF4UE",
-"src": "rbn",
-"t": 1795481739
 },
 "rbn|DK0TE|15m|CW": {
 "band": "15m",
@@ -4697,17 +4653,6 @@
 "src": "rbn",
 "t": 1796051262
 },
-"rbn|K5EM|40m|CW": {
-"band": "40m",
-"freq": 7.0416,
-"lat": 47.5,
-"lon": -123.0,
-"mode": "CW",
-"snr": -1,
-"spotter": "K5EM",
-"src": "rbn",
-"t": 1795481953
-},
 "rbn|K5TR|17m|CW": {
 "band": "17m",
 "freq": 18.09,
@@ -4762,17 +4707,6 @@
 "spotter": "K7CO",
 "src": "rbn",
 "t": 1796511853
-},
-"rbn|K7CO|40m|CW": {
-"band": "40m",
-"freq": 7.0416,
-"lat": 40.5,
-"lon": -111.0,
-"mode": "CW",
-"snr": 10,
-"spotter": "K7CO",
-"src": "rbn",
-"t": 1795481953
 },
 "rbn|K9IMM|20m|CW": {
 "band": "20m",
@@ -5961,17 +5895,6 @@
 "spotter": "WC2L",
 "src": "rbn",
 "t": 1796051262
-},
-"rbn|WC2L|40m|CW": {
-"band": "40m",
-"freq": 7.0416,
-"lat": 42.5,
-"lon": -73.0,
-"mode": "CW",
-"snr": 9,
-"spotter": "WC2L",
-"src": "rbn",
-"t": 1795481953
 },
 "rbn|WC8GOP|20m|CW": {
 "band": "20m",
